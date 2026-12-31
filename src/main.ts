@@ -19,7 +19,7 @@ export { UpgradeScripts }
 
 const STATUS: Record<ConnectionError, [InstanceStatus, string]> = {
 	app_not_running: [InstanceStatus.Disconnected, 'Worship LIVE is not running on this computer'],
-	not_a_mac: [InstanceStatus.BadConfig, 'Worship LIVE runs on a Mac. Enter the IP of that Mac and its password'],
+	not_a_mac: [InstanceStatus.BadConfig, 'Worship LIVE runs on a Mac or a Windows PC. Enter the IP of that computer and its password'],
 	no_password: [InstanceStatus.BadConfig, 'Enter the password shown in Worship LIVE on that computer'],
 	unreachable: [InstanceStatus.ConnectionFailure, 'Worship LIVE was not found at that address'],
 	bad_key: [InstanceStatus.AuthenticationFailure, 'The password does not match'],

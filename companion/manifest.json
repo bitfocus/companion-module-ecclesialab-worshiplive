@@ -4,7 +4,7 @@
 	"id": "ecclesialab-worshiplive",
 	"name": "ecclesialab-worshiplive",
 	"shortname": "worshiplive",
-	"description": "Control Worship LIVE, the worship subtitle and presentation app for Mac",
+	"description": "Control Worship LIVE, the worship subtitle and presentation app for Mac and Windows",
 	"version": "0.0.0",
 	"license": "MIT",
 	"repository": "git+https://github.com/bitfocus/companion-module-ecclesialab-worshiplive.git",

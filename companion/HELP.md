@@ -1,12 +1,12 @@
 ## Ecclesia Lab: Worship LIVE
 
-Control [Worship LIVE](https://ecclesialab.co.kr/), the worship subtitle and presentation app for Mac.
+Control [Worship LIVE](https://ecclesialab.co.kr/), the worship subtitle and presentation app for Mac and Windows.
 
 Requires Worship LIVE 2.1 or later.
 
 ### Setup
 
-**Worship LIVE on the same Mac as Companion**
+**Worship LIVE on the same computer as Companion**
 
 Add the connection and leave the settings as they are. There is nothing to turn on in Worship LIVE and no password to enter. The connection turns green as soon as Worship LIVE is running.
 
